@@ -5,9 +5,11 @@
     <classes>
       <class name="test.LoginTest">
         <methods>
+          <include name="teardownReport"/>
           <include name="setup"/>
           <include name="tearDown"/>
-          <include name="loginValidTest"/>
+          <include name="setupReport"/>
+          <include name="loginTestInvalidCredentials"/>
         </methods>
       </class> <!-- test.LoginTest -->
     </classes>
