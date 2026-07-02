@@ -76,7 +76,7 @@ public class LoginTest extends BaseTest {
 		Log.info("Verifying Page Title...");
 		test.info("Verifying page Title");
 
-		Assert.assertEquals(driver.getTitle(), "Facebookk");
+		Assert.assertEquals(driver.getTitle(), "Facebook");
 		test.pass("Login Successful");
 	}
 }
