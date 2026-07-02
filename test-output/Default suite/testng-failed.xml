@@ -5,8 +5,8 @@
     <classes>
       <class name="test.LoginTest">
         <methods>
-          <include name="teardownReport"/>
           <include name="setup"/>
+          <include name="teardownReport"/>
           <include name="tearDown"/>
           <include name="setupReport"/>
           <include name="loginTestInvalidCredentials"/>
